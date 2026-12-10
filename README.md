@@ -71,6 +71,7 @@ El analizador genera un gráfico de coherencia informacional y un reporte asocia
 
 ## Documentación técnica y papers
 
+- **Vindicator v6.1:** [nota técnica](docs/investigacion/PNLIO_Vindicator_v6_1_Nota_Tecnica.pdf), [anexo de código](docs/investigacion/PNLIO_Vindicator_Codigo_Integro.pdf) y [programa Python](tools/vindicator/vindicator_esqueleto_2.py). Desde la raíz del repositorio, ejecuta `python3 tools/vindicator/vindicator_esqueleto_2.py` con Ollama local y `phi3` disponibles. El programa incluye su [licencia Apache 2.0](tools/vindicator/LICENSE).
 - **[PNLIO-Paper-Academico-Completo.pdf](docs/investigacion/PNLIO-Paper-Academico-Completo.pdf):** documento central de investigación.
 - **[ADENDA_TECNICA_NIK_v11_PROPUESTAS.pdf](docs/investigacion/ADENDA_TECNICA_NIK_v11_PROPUESTAS.pdf):** propuestas técnicas para la evolución del kernel.
 - **[COMPARATIVA_PHI_VS_GODEAR24.pdf](docs/investigacion/COMPARATIVA_PHI_VS_GODEAR24.pdf):** comparación entre la métrica Phi y la ecuación GODEAR24.
