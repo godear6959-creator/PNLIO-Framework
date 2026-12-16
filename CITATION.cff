@@ -6,7 +6,7 @@ type: software
 authors:
   - family-names: "De la Rivera Arellano"
     given-names: "Gonzalo Mauricio"
-    orcid: "https://orcid.org/0009-0001-9455-8416"
+    orcid: "https://orcid.org/0009-0001-9055-8416"
     city: "Chillán"
     country: CL
 repository-code: "https://github.com/godear6959-creator/PNLIO-Framework"
