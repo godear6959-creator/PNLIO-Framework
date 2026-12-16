@@ -1,0 +1,24 @@
+# © 2026 Gonzalo Mauricio De la Rivera Arellano · Apache 2.0
+cff-version: 1.2.0
+message: "Si utiliza este trabajo, por favor, cítelo con estos datos. Consulte AUTHORSHIP.md para la declaración de colaboración humano-IA."
+title: "PNLIO Framework: Programación Neuro-Lingüística Inversa Ontológica"
+type: software
+authors:
+  - family-names: "De la Rivera Arellano"
+    given-names: "Gonzalo Mauricio"
+    orcid: "https://orcid.org/0009-0001-9455-8416"
+    city: "Chillán"
+    country: CL
+repository-code: "https://github.com/godear6959-creator/PNLIO-Framework"
+url: "https://github.com/godear6959-creator/PNLIO-Framework"
+license: Apache-2.0
+abstract: "Framework experimental para el análisis de coherencia informacional y la trazabilidad de interacciones humano-IA, desarrollado como colaboración declarada entre una persona y sistemas de IA."
+keywords:
+  - coherencia informacional
+  - simbiosis humano-IA
+  - IA local
+  - PNLIO
+# Completar al archivar una versión en Zenodo:
+# version:
+# date-released:
+# doi:
