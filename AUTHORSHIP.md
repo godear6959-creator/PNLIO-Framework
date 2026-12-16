@@ -3,7 +3,7 @@
 
 **Proyecto:** PNLIO Framework (Programación Neuro-Lingüística Inversa Ontológica)  
 **Autor:** Gonzalo Mauricio De la Rivera Arellano · Chillán, Chile  
-**ORCID:** https://orcid.org/0009-0001-9455-8416  
+**ORCID:** https://orcid.org/0009-0001-9055-8416  
 **Fecha:** 16 de diciembre de 2026
 
 ## 1. Declaración
@@ -41,3 +41,5 @@ Consultar [CITATION.cff](CITATION.cff).
 
 ## 8. Licencia
 Apache 2.0; consultar [LICENSE](LICENSE).
+
+La licencia general de la rama principal es Apache-2.0. Las versiones históricas y los componentes con licencias propias conservan los términos y avisos aplicables a su distribución original. Esta actualización documental no revoca permisos previamente concedidos ni modifica licencias de terceros.
