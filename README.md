@@ -103,6 +103,15 @@ PNLIO es un experimento de investigación en progreso. Los resultados deben inte
 ---
 
 **Repositorio:** https://github.com/godear6959-creator/PNLIO-Framework  
-**Licencia:** MIT  
+**Licencia:** [Apache-2.0](LICENSE)  
 **Versión de referencia:** 7.0  
 **Autor:** Gonzalo Mauricio De la Rivera Arellano
+
+
+**ORCID:** https://orcid.org/0009-0001-9055-8416
+
+**Actualización documental:** 16 de diciembre de 2026.
+
+La licencia general de la rama principal es Apache-2.0. Las versiones históricas y los componentes con licencias propias conservan los términos y avisos aplicables a su distribución original. Esta actualización documental no revoca permisos previamente concedidos ni modifica licencias de terceros.
+
+**Colaboración humano-IA:** ChatGPT (OpenAI), Meta AI (Meta), Kimi (Moonshot AI), Le Chat (Mistral AI), Gemini (Google) y Claude (Anthropic), bajo dirección y responsabilidad del autor humano. Véase [AUTHORSHIP.md](AUTHORSHIP.md) y [CITATION.cff](CITATION.cff).
