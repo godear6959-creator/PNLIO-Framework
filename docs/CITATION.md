@@ -19,7 +19,7 @@
   month={February},
   howpublished={\url{https://github.com/godear6959-creator/PNLIO-Framework}},
   note={Open Source Framework, GitHub Repository},
-  license={MIT}
+  license={Apache-2.0}
 }
 ```
 
@@ -179,9 +179,9 @@ Actualmente, PNLIO no tiene DOI asignado. Para obtener uno:
 ### Identificadores Alternativos
 
 - **GitHub URL:** https://github.com/godear6959-creator/PNLIO-Framework
-- **Autor ORCID:** [Pendiente - Gonzalo puede crear en orcid.org]
-- **Versión actual:** v1.1 (Febrero 2026)
-- **Licencia:** MIT
+- **Autor ORCID:** https://orcid.org/0009-0001-9055-8416
+- **Versión histórica de referencia:** v1.1 (Febrero 2026)
+- **Licencia:** Apache-2.0
 
 ---
 
@@ -209,11 +209,11 @@ de https://github.com/godear6959-creator/PNLIO-Framework
 - ✅ Año: 2026
 - ✅ Título completo: PNLIO: Programación Neuro-Lingüística Inversa Ontológica
 - ✅ URL del repositorio
-- ✅ Licencia: MIT
+- ✅ Licencia: Apache-2.0
 
 **Evite:**
 - ❌ Atribuir a otros autores
-- ❌ Omitir la licencia MIT
+- ❌ Omitir la licencia aplicable
 - ❌ Usar versiones antiguas sin especificar
 - ❌ Modificar el código sin documentar cambios
 
@@ -221,9 +221,9 @@ de https://github.com/godear6959-creator/PNLIO-Framework
 
 PNLIO es resultado de co-creación entre Gonzalo de la Rivera Arellano (humano) e IA (múltiples modelos).
 
-**Citación apropiada:**
+**Citación apropiada (autor humano; colaboración IA reconocida por separado):**
 ```
-De la Rivera Arellano, G. & IA (co-creación recíproca). (2026). PNLIO Framework.
+De la Rivera Arellano, G. M. (2026). PNLIO Framework. GitHub. https://github.com/godear6959-creator/PNLIO-Framework
 ```
 
 ---
@@ -309,5 +309,12 @@ Si utilizas PNLIO en tu investigación, considera:
 
 **Guía de Citación - PNLIO Framework v1.1**  
 **Febrero 2026**  
-**Licencia: MIT**  
+**Licencia: Apache-2.0**  
 **Autor:** Gonzalo Mauricio De la Rivera Arellano
+
+
+## Actualización documental — 16 de diciembre de 2026
+
+La licencia general de la rama principal es Apache-2.0. Las versiones históricas y los componentes con licencias propias conservan los términos y avisos aplicables a su distribución original. Esta actualización documental no revoca permisos previamente concedidos ni modifica licencias de terceros.
+
+Reconocimiento: ChatGPT, Meta AI, Kimi, Le Chat, Gemini y Claude. Véase [declaración de autoría](../AUTHORSHIP.md) y [metadatos de citación](../CITATION.cff). Los ejemplos de artículos, tesis y conferencias de esta guía son ilustrativos y no constituyen evidencia de replicación independiente. La fecha original de febrero de 2026 se conserva; el estado actual del DOI no ha sido verificado.
